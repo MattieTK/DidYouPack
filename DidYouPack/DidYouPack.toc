@@ -1,0 +1,13 @@
+## Interface: 16001
+## Title: Did You Pack?
+## Notes: Stops you at a city's flight master if you're short of reagents or ammo, or your gear needs repairing. /dyp for settings.
+## Author: tk.gg
+## Version: 1.0.0
+## X-Curse-Project-ID: 1927691
+## SavedVariablesPerCharacter: DidYouPackDB
+## IconTexture: Interface\Icons\INV_Misc_Bag_08
+## AddonCompartmentFunc: DidYouPack_OnAddonCompartmentClick
+## Category: Bags & Inventory
+Supplies.lua
+Window.lua
+Core.lua
