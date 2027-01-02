@@ -2,7 +2,7 @@
 
 Stops you at the flight master if you're short of reagents or ammo, or your gear needs repairing.
 
-![A warning over the flight map: 4 of 600 arrows, and durability at 38%](media/feature.png)
+![A leather pack with arrows, and the warning: 4 of 600 arrows, and durability at 38%](media/feature.png)
 
 The folder players install is [`DidYouPack/`](DidYouPack/README.md), which also has the player-facing
 description. It has no dependencies and saves its settings per character.
@@ -15,7 +15,7 @@ description. It has no dependencies and saves its settings per character.
 | `DidYouPack/Window.lua` | The warning over the flight map, and the settings. |
 | `DidYouPack/Core.lua` | Game events and slash commands. |
 | `tests/pack_test.lua` | Loads the add-on against a small WoW mock and opens flight maps. |
-| `media/logo.png`, `media/feature.png` | CurseForge logo and gallery image, rendered from the HTML beside them. |
+| `media/logo.png`, `media/feature.png` | CurseForge logo and gallery image: Blender renders, from the scripts and page in `media/source/`. |
 | `tools/check.sh` | Syntax check, tests, then package. |
 | `tools/package.py` | Builds `dist/DidYouPack-<version>.zip`. |
 
